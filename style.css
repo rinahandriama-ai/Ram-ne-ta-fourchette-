@@ -34,7 +34,7 @@ html[lang="ar"] {
 html {
   scroll-behavior: smooth;
 }
-
+/* corps de la page : police , caractère sans serif , fond et mesure des espacement interlignes */
 body {
   font-family: 'Nunito', Arial, sans-serif;
   background-color: var(--papier);
@@ -53,17 +53,17 @@ html[lang="ar"] * {
 }
 
 /* Le vichy jaune, commun à l'en-tête et à la nappe */
-header,
+header,/*Haut de page */
 .table {
   background-color: var(--vichy);
   background-image:
-    linear-gradient(90deg, rgba(255, 255, 255, 0.5) 50%, transparent 50%),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.5) 50%, transparent 50%),/* niveau de transparence aussi mentionné */
     linear-gradient(rgba(255, 255, 255, 0.5) 50%, transparent 50%);
-  background-size: 56px 56px;
+  background-size: 56px 56px; /* Dimension en pixels */
 }
 /* bloc du design du fond de la page ,couleur , dimension des traits pour le motif vichy*/
 /* ---------- Icônes dessinées en traits ---------- */
-.icone {
+.icone { /* dimension , taille , forme et stymle */
   width: 1em;
   height: 1em;
   fill: none;
@@ -80,9 +80,9 @@ header,
 .annonce {
   display: flex;
   flex-wrap: wrap;
-  align-items: center;
+  align-items: center/* pour centrer */
   justify-content: center;
-  gap: 8px 24px;
+  gap: 8px 24px; 
   padding: 10px 15px;
   background: var(--rouge);
   color: white;
