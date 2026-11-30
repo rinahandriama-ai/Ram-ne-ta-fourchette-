@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="fr" dir="ltr">
-  <!-- -->
+
+  <--!haut de page -- >
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -12,7 +14,7 @@
 </head>
 <body>
 
-  <!-- Bibliothèque d'icônes (invisible) : on les réutilise ensuite avec <use> -->
+  <!--Toutes les icones , petites images qui sont en fond , avec les coordonnées de leurs emplacements et leurs tailles  -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
     <symbol id="i-fourchette" viewBox="0 0 64 64"><path d="M22 6v14M32 6v14M42 6v14M22 20c0 8 4 10 10 10s10-2 10-10M32 30v28"/></symbol>
     <symbol id="i-cuillere" viewBox="0 0 64 64"><ellipse cx="32" cy="18" rx="10" ry="13"/><path d="M32 31v27"/></symbol>
@@ -40,7 +42,7 @@
   </div>
 
   <header>
-    <!-- Guirlande -->
+    <!-- Guirlande, flottant f... c'est la position du mot dans l'ordre -->
     <div class="fanions" id="fanions"></div>
 
     <span class="flottant f1"><svg class="icone"><use href="#i-fourchette"/></svg></span>
@@ -61,21 +63,21 @@
       <img src="images/logo-avignon-universite.png" alt="Avignon Université">
       <span class="logo-univ-texte">Avignon Université</span>
     </a>
-
+<!--petites images en dessous du logo: fourchette, toque, cuillere dans cet ordre  -->
     <p class="logo" aria-hidden="true">
       <svg class="icone"><use href="#i-fourchette"/></svg>
       <svg class="icone grand"><use href="#i-toque"/></svg>
       <svg class="icone"><use href="#i-cuillere"/></svg>
     </p>
-
+<!--banière en bas "atelier degustation , police data-i18n "-->
     <p class="surtitre" data-i18n="surtitre">Atelier dégustation • Mixité des cultures</p>
-
+<!--grand titre -->
     <h1>
       <span class="mot-script">Ramène</span>
       <span class="mot-ta">ta</span>
       <span class="mot-gras">fourchette</span>
     </h1>
-
+<!--slogan police -->
     <p class="slogan" data-i18n="slogan">Un repas, mille cultures, une seule grande table !</p>
 
     <div class="calendrier">
@@ -83,14 +85,14 @@
       <span class="jour-num" id="cal-jour">20</span>
       <span class="jour-nom" id="cal-nom">Vendredi</span>
     </div>
-
+<!--rubrique de la date , première ligne le calendrier style compte rebour , ligne suivante (infos) : heure et lieu ; ligne d'apres( sticker) banière bonne humeur incluse; dernière ligne( bouton)pour le concept-->
     <p class="compte" id="compte-a-rebours"></p>
     <p class="infos" id="infos">Heure : À COMPLÉTER • Lieu : À COMPLÉTER</p>
     <p class="sticker" data-i18n="sticker">Bonne humeur incluse !</p>
     <a href="#concept" class="bouton" data-i18n="bouton_concept">Découvrir le concept</a>
-  </header>
+  </header> <!--fin de la partie "en tete "-->
 
-  <!-- Bandeau « Bienvenue » en plusieurs langues -->
+  <!-- Bandeau « Bienvenue » en plusieurs langues "calssdefile pour faire défiler les mots " prmier mot " bienvenue " -->
   <div class="bienvenue">
     <div class="defile" id="defile">
       <span>Bienvenue</span>
@@ -106,24 +108,25 @@
       <span>Добро пожаловать</span>
       <span>स्वागत है</span>
     </div>
-  </div>
+  </div><!-- fin des instructions pour cett banière -->
 
-  <!-- La nappe motif vichy jaune qui entoure le panneau -->
+  <!--encadré en jaune plus clair -->
   <div class="table">
 
     <main>
 
       <!-- Décorations sur les côtés  -->
+       <!-- images des drapeaux -->
       <div class="decor" aria-hidden="true">
         <div class="drapeau d-fr"><span class="mat"></span><span class="tissu"></span></div>
         <div class="drapeau d-es"><span class="mat"></span><span class="tissu"></span></div>
         <div class="drapeau d-ru"><span class="mat"></span><span class="tissu"></span></div>
-
+<!--icones des ustensiles -->
         <span class="ustensile u-cuillere"><svg class="icone"><use href="#i-cuillere"/></svg></span>
         <span class="ustensile u-baguettes"><svg class="icone"><use href="#i-baguettes"/></svg></span>
         <span class="ustensile u-cuillere2"><svg class="icone"><use href="#i-cuillere"/></svg></span>
         <span class="ustensile u-fourchette"><svg class="icone"><use href="#i-fourchette"/></svg></span>
-
+<!-- icones un peu flottantes -->
         <span class="ustensile u-tomate"><svg class="icone"><use href="#i-tomate"/></svg></span>
         <span class="ustensile u-ail"><svg class="icone"><use href="#i-ail"/></svg></span>
         <span class="ustensile u-citron"><svg class="icone"><use href="#i-agrume"/></svg></span>
@@ -139,51 +142,51 @@
           à travers la cuisine. Chaque participant prépare un plat ou un dessert
           et le partage avec les autres : on goûte, on échange, on découvre.
         </p>
-
-        <div class="etapes">
+<!-- les 3 etapes a suivre "h3" je pense que c'est ordre d'emplacment une appartenance a une troisième entité vu qu'en haut on deja eu "h1" et "h2"; "i-... " désihne l'icone qu'on affiche en deco-->
+        <div class="etapes"><!--etape 1 : premier encadre-->
           <article class="etape">
             <span class="picto"><svg class="icone"><use href="#i-marmite"/></svg></span>
             <h3 data-i18n="etape1_titre">1. Choisissez votre plat</h3>
             <p data-i18n="etape1_texte">Un plat emblématique de votre pays ou de votre culture, ou simplement un plat que vous aimez et que vous avez envie de partager.</p>
-          </article>
-          <article class="etape">
+          </article><!--fin de l'encadre, passer a un autre -->
+          <article class="etape"><!--etape 2 :deuxième encadre-->
             <span class="picto"><svg class="icone"><use href="#i-carnet"/></svg></span>
             <h3 data-i18n="etape2_titre">2. Détaillez les ingrédients</h3>
             <p data-i18n="etape2_texte">Lors de l'inscription, listez précisément les ingrédients utilisés. C'est essentiel pour protéger les personnes allergiques.</p>
           </article>
-          <article class="etape">
+          <article class="etape"><!-- troisième encadre -->
             <span class="picto"><svg class="icone"><use href="#i-assiette"/></svg></span>
             <h3 data-i18n="etape3_titre">3. Partagez le jour J</h3>
             <p data-i18n="etape3_texte">Apportez votre préparation le jour de l'atelier, racontez-nous son histoire et goûtez celles des autres.</p>
-          </article>
-        </div>
-
+          </article><!-- fin de l'encadre -->
+        </div><!-- fin de cette diposition en encadre successifs-->
+<!--mention sur les allergènes , ligne suivante-->
         <p class="note" data-i18n="note_html"><strong>Allergies :</strong> merci d'être le plus précis possible sur les ingrédients et de cocher les allergènes présents dans votre préparation. Chacun pourra ainsi déguster en toute sécurité.</p>
       </section>
 
-      <!séparation des parties--
+      <!-- icones decoratifs sur les cotes droit en bas de l'ncadre pricipal , avec des etoiles pour les separer; avec l'odre svg span etoiles et span soit icone etoile et icone / etoile icone etoile icone-->
       <div class="sep" aria-hidden="true">
         <svg class="icone"><use href="#i-fourchette"/></svg><span>✦</span>
         <svg class="icone"><use href="#i-cuillere"/></svg><span>✦</span>
         <svg class="icone"><use href="#i-baguettes"/></svg><span>✦</span>
         <svg class="icone"><use href="#i-cuillere"/></svg><span>✦</span>
         <svg class="icone"><use href="#i-fourchette"/></svg>
-      </div>
+      </div> <!-- fin des instructions-->
 
       <!-- 2. L'inscription -->
-      <section id="inscription">
+      <section id="inscription"> <!-- nom du bloc -->
         <h2 data-i18n="inscription_titre">Je m'inscris</h2>
         <p class="intro" data-i18n="inscription_intro">Une fois le concept lu, remplissez le formulaire ci-dessous.</p>
 
         <form id="formulaire" class="carte">
           <input type="hidden" name="_subject" value="Nouvelle inscription - Ramène ta fourchette">
 
-          <div class="deux-colonnes">
-            <div>
+          <div class="deux-colonnes"> <!-- place cote a cote , comme deux colones-->
+            <div><!--bloc pour la case du prenom de l'utilisateur -->
               <label for="prenom" data-i18n="label_prenom">Prénom</label>
-              <input type="text" id="prenom" name="prenom" maxlength="50" required>
+              <input type="text" id="prenom" name="prenom" maxlength="50" required><!--police texte -->
             </div>
-            <div>
+            <div><!--bloc pour la case du nom de l'utilisateur -->
               <label for="nom" data-i18n="label_nom">Nom</label>
               <input type="text" id="nom" name="nom" maxlength="50" required>
             </div>
@@ -192,19 +195,19 @@
           <label for="email" data-i18n="label_email">Adresse e-mail</label>
           <input type="email" id="email" name="email" maxlength="100" placeholder="pour vous confirmer l'inscription" data-i18n-placeholder="ph_email" required>
 
-          <div class="deux-colonnes">
+          <div class="deux-colonnes"><!-- place cote a cote , comme deux colones-->
             <div>
               <label for="type" data-i18n="label_type">Vous apportez</label>
-              <select id="type" name="type" required>
+              <select id="type" name="type" required><!-- case pour que l'utilisateur choisisse entre un plat ou un dessert -->
                 <option value="" data-i18n="opt_choisir">Choisir...</option>
                 <option value="Plat" data-i18n="opt_plat">Un plat</option>
                 <option value="Dessert" data-i18n="opt_dessert">Un dessert</option>
               </select>
             </div>
-            <div>
+            <div><!--debut d'instruction-->
               <label for="plat" data-i18n="label_plat">Nom du plat</label>
-              <input type="text" id="plat" name="plat" maxlength="100" placeholder="Ex : Mafé, Tarte tatin..." data-i18n-placeholder="ph_plat" required>
-            </div>
+              <input type="text" id="plat" name="plat" maxlength="100" placeholder="Ex : Mafé, Tarte tatin..." data-i18n-placeholder="ph_plat" required><!--redaction de l'exemple; mex length pour le nombre de caractère max que l'utilisateur peut mettre -->
+            </div><!-- fin de l'instruction -->
           </div>
 
           <label for="origine" data-i18n="label_origine">Pays ou culture d'origine du plat</label>
@@ -212,7 +215,7 @@
 <!-- bloc pour la case des ingrédients utilisés --> 
           <label for="ingredients" data-i18n="label_ingredients">Liste détaillée des ingrédients</label>
           <textarea id="ingredients" name="ingredients" rows="5" maxlength="800" placeholder="Ex : poulet, oignons, farine de blé, beurre de cacahuète, huile d'arachide, sel..." data-i18n-placeholder="ph_ingredients" required></textarea>
-<!--bloc pour le chois des allergènes -->
+<!--bloc pour le choix des allergènes --><!--checkbox pour que l'utilisateur puisse cocher -->
           <fieldset>
             <legend data-i18n="legend_allergenes">Allergènes présents dans votre préparation</legend>
             <div class="allergenes">
@@ -230,14 +233,14 @@
               <label class="case"><input type="checkbox" name="allergenes" value="Sulfites"> <span data-i18n="all_sulfites">Sulfites</span></label>
               <label class="case"><input type="checkbox" name="allergenes" value="Lupin"> <span data-i18n="all_lupin">Lupin</span></label>
               <label class="case"><input type="checkbox" name="allergenes" value="Mollusques"> <span data-i18n="all_mollusques">Mollusques</span></label>
-            </div>
+            </div><!--fin de l'instruction -->
           </fieldset>
-<!--checkbox de confirmation -->
+<!-- confirmation -->
           <label class="case confirmation">
             <input type="checkbox" name="concept_lu" value="oui" required>
-            <span data-i18n="concept_lu">J'ai lu et compris le concept de l'atelier.</span>
+            <span data-i18n="concept_lu">J'ai lu et compris le concept de l'atelier.</span> <!--ce qui ecrit pour redemander a l'utilisateur si il a bien compris les choses-->
           </label>
-
+<!-- petite ligne de mention pour la confidentialite -->
           <p class="confidentialite" data-i18n="confidentialite">Vos informations servent uniquement à l'organisation de l'atelier.</p>
 
           <button type="submit" class="bouton" data-i18n="bouton_envoi">Je m'inscris</button>
@@ -247,7 +250,7 @@
 
     </main>
 
-    <!-- Les verres levés -->
+    <!-- Les petites images de verres levés -->
     <div class="sante">
       <div class="verres" aria-hidden="true">
         <span class="v1"><svg class="icone"><use href="#i-flute"/></svg></span>
@@ -259,9 +262,9 @@
 
   </div>
 
-  <footer>
+  <footer><!--bas de page -->
     <p class="logo-pied">
-      <a class="logo-univ" href="https://univ-avignon.fr" target="_blank" rel="noopener">
+      <a class="logo-univ" href="https://univ-avignon.fr" target="_blank" rel="noopener"><!--menes vers le site de l'uni-->
         <img src="images/logo-avignon-universite.png" alt="Avignon Université">
         <span class="logo-univ-texte">Avignon Université</span>
       </a>
@@ -277,6 +280,6 @@
     <p class="date-pied" id="date-pied">Vendredi 20 novembre 2026</p>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="script.js"></script><!--mentionne qu'une page scripts;js est reliée pour apporter d'avantage d'inscriptions , plus pour l'esthetisme , la c'est vraiment le sit en globalité, la disposition des éléments, quels écritures et ou sur la page -->
 </body>
 </html>

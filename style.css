@@ -1,7 +1,7 @@
 /* =====================================================
    RAMÈNE TA FOURCHETTE : feuille de style
    ===================================================== */
-/* GRAND TITRE, en-tete    */
+/* GRAND TITRE, en-tete , couleur mzntionné par leurs références , police   */
 :root {
   --rouge: #cf3a24;
   --ocre: #f7a600;
@@ -30,7 +30,7 @@ html[lang="ar"] {
   padding: 0;
   box-sizing: border-box;
 }
-/* bloc de réglage de la page */
+/* bloc de réglage de la page, scroller  */
 html {
   scroll-behavior: smooth;
 }
